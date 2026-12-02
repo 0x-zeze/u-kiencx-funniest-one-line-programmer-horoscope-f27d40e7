@@ -4,7 +4,8 @@
 import os
 from pathlib import Path
 
-HOROSCOPE = (
+# Written verbatim to /output/entry.txt and $MAKEFUN_OUTPUT_DIR/entry.txt when set.
+ENTRY = (
     "Libra: Someone you admire shows boundless faith in your judgment today, "
     "approving your 800-line payments PR eleven seconds after you open it."
 )
@@ -12,7 +13,7 @@ HOROSCOPE = (
 
 def write_entry(path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(HOROSCOPE, encoding="utf-8")
+    path.write_text(ENTRY, encoding="utf-8")
 
 
 def main() -> None:
